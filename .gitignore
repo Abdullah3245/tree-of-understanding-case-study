@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.log
+.env
+.env.*
+# React Bits Pro source is licensed to one developer: installed locally, never committed.
+# The wrappers in src/components/rb fall back to Motion/CSS when these files are absent.
+src/components/react-bits/*.tsx
