@@ -1,0 +1,251 @@
+{
+  "images": [
+    {
+      "id": "hifi-step-1",
+      "source": "algorithms-overview.png",
+      "files": {
+        "1000": "media/hifi/hifi-step-1-1000.webp",
+        "full": "media/hifi/hifi-step-1-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The Algorithms knowledge map with eight concept nodes, from Graph Theory down to Bellman–Ford and Dijkstra, joined by labelled lines such as \"traversal\" and \"algorithm for\". The right panel shows the map overview: 8 concepts, 24 files and a \"Start with a concept\" prompt.",
+      "flowStep": 1,
+      "caption": "Step 1: the Algorithms map shows concepts as connected nodes"
+    },
+    {
+      "id": "hifi-step-2",
+      "source": "algorithms-c-bfs.png",
+      "files": {
+        "1000": "media/hifi/hifi-step-2-1000.webp",
+        "full": "media/hifi/hifi-step-2-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "BFS is selected on the Algorithms map; Graph Theory and Shortest Paths stay visible while DFS, Sorting, Greedy, Bellman–Ford and Dijkstra fade. The side panel lists BFS's four files, starting with BFS_shortest_paths.pdf, and its two connected concepts.",
+      "flowStep": 2,
+      "caption": "Step 2: selecting BFS keeps related concepts and fades the rest"
+    },
+    {
+      "id": "hifi-step-3",
+      "source": "algorithms-c-bfs-f-bfs-shortest-paths-pdf.png",
+      "files": {
+        "1000": "media/hifi/hifi-step-3-1000.webp",
+        "full": "media/hifi/hifi-step-3-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The file panel for BFS_shortest_paths.pdf with a quick preview titled \"BFS → shortest paths\"; a highlighted line says to use Dijkstra's algorithm when edges have weights. Below it are the linked concepts BFS and Shortest Paths and a \"Link to another concept\" button.",
+      "flowStep": 3,
+      "caption": "Step 3: the note preview mentions Dijkstra"
+    },
+    {
+      "id": "hifi-step-4",
+      "source": "rel-dialog-dijkstra.png",
+      "files": {
+        "1000": "media/hifi/hifi-step-4-1000.webp",
+        "full": "media/hifi/hifi-step-4-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "A \"Link to Dijkstra\" dialog over the dimmed map asks how BFS_shortest_paths.pdf relates, with \"related to\" selected among six relationship options. A note reads \"One file, now in 3 concepts. No copies created.\" above a \"Create connection\" button.",
+      "flowStep": 4,
+      "caption": "Step 4: a short label describes the new connection"
+    },
+    {
+      "id": "hifi-step-4b",
+      "source": "link-mode.png",
+      "files": {
+        "1000": "media/hifi/hifi-step-4b-1000.webp",
+        "full": "media/hifi/hifi-step-4b-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "Link mode on the Algorithms map: a dark banner reads \"Choose a concept\" for BFS_shortest_paths.pdf, and candidate concepts such as DFS, Sorting, Greedy, Bellman–Ford and Dijkstra have dashed outlines with a plus badge. The file panel stays open on the right.",
+      "flowStep": 4,
+      "caption": "Step 4: link mode marks the concepts the file can join"
+    },
+    {
+      "id": "hifi-step-5",
+      "source": "linked-dijkstra.png",
+      "files": {
+        "1000": "media/hifi/hifi-step-5-1000.webp",
+        "full": "media/hifi/hifi-step-5-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "Dijkstra is selected and its panel now lists three files, with BFS_shortest_paths.pdf at the top marked NEW and labelled \"3 concepts · related to\". A toast at the bottom reads \"Linked to Dijkstra · one file, 3 concepts\" with an Undo link.",
+      "flowStep": 5,
+      "caption": "Step 5: Dijkstra now lists the note, with Undo in the toast"
+    },
+    {
+      "id": "hifi-step-5b",
+      "source": "folders-after-link.png",
+      "files": {
+        "1000": "media/hifi/hifi-step-5b-1000.webp",
+        "full": "media/hifi/hifi-step-5b-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The Algorithms Folders view shows the same files as a tree under each concept; under BFS, BFS_shortest_paths.pdf carries a \"3 concepts\" badge and lists BFS · Shortest Paths · Dijkstra. The \"Linked to Dijkstra\" toast with Undo is still visible.",
+      "flowStep": 5,
+      "caption": "Step 5: Folders view shows the file under each linked concept"
+    },
+    {
+      "id": "hifi-step-6",
+      "source": "quickfind-bfs.png",
+      "files": {
+        "1000": "media/hifi/hifi-step-6-1000.webp",
+        "full": "media/hifi/hifi-step-6-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "Typing \"bfs\" in the top search opens a Quick find list over Home: the BFS concept first, then four files including BFS_shortest_paths.pdf and Lecture 7 — Graph Search.pdf, and a \"View all 4 file results\" link.",
+      "flowStep": 6,
+      "caption": "Step 6: quick find returns the concept and its files"
+    },
+    {
+      "id": "hifi-home",
+      "source": "home.png",
+      "files": {
+        "1000": "media/hifi/hifi-home-1000.webp",
+        "full": "media/hifi/hifi-home-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The Home screen greets Jimmy with \"Make room for understanding.\" and shows three map cards (Algorithms, Biology, HCI) with file and concept counts. Below, \"Waiting for a connection\" lists three unlinked files with suggested concepts and Link buttons.",
+      "flowStep": null,
+      "caption": "Home in the hi-fi prototype"
+    },
+    {
+      "id": "hifi-map-bfs",
+      "source": "algorithms-c-bfs.png",
+      "files": {
+        "1000": "media/hifi/hifi-map-bfs-1000.webp",
+        "full": "media/hifi/hifi-map-bfs-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "BFS is selected on the Algorithms map; Graph Theory and Shortest Paths stay visible while DFS, Sorting, Greedy, Bellman–Ford and Dijkstra fade. The side panel lists BFS's four files, starting with BFS_shortest_paths.pdf, and its two connected concepts.",
+      "flowStep": null,
+      "caption": "BFS selected on the Algorithms map"
+    },
+    {
+      "id": "hifi-file-bfs-shortest-paths",
+      "source": "algorithms-c-bfs-f-bfs-shortest-paths-pdf.png",
+      "files": {
+        "1000": "media/hifi/hifi-file-bfs-shortest-paths-1000.webp",
+        "full": "media/hifi/hifi-file-bfs-shortest-paths-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The file panel for BFS_shortest_paths.pdf with a quick preview titled \"BFS → shortest paths\"; a highlighted line says to use Dijkstra's algorithm when edges have weights. Below it are the linked concepts BFS and Shortest Paths and a \"Link to another concept\" button.",
+      "flowStep": null,
+      "caption": "File panel for BFS_shortest_paths.pdf"
+    },
+    {
+      "id": "hifi-link-mode",
+      "source": "link-mode.png",
+      "files": {
+        "1000": "media/hifi/hifi-link-mode-1000.webp",
+        "full": "media/hifi/hifi-link-mode-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "Link mode on the Algorithms map: a dark banner reads \"Choose a concept\" for BFS_shortest_paths.pdf, and candidate concepts such as DFS, Sorting, Greedy, Bellman–Ford and Dijkstra have dashed outlines with a plus badge. The file panel stays open on the right.",
+      "flowStep": null,
+      "caption": "Link mode with candidate concepts outlined"
+    },
+    {
+      "id": "hifi-relationship-dijkstra",
+      "source": "rel-dialog-dijkstra.png",
+      "files": {
+        "1000": "media/hifi/hifi-relationship-dijkstra-1000.webp",
+        "full": "media/hifi/hifi-relationship-dijkstra-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "A \"Link to Dijkstra\" dialog over the dimmed map asks how BFS_shortest_paths.pdf relates, with \"related to\" selected among six relationship options. A note reads \"One file, now in 3 concepts. No copies created.\" above a \"Create connection\" button.",
+      "flowStep": null,
+      "caption": "Relationship dialog for the link to Dijkstra"
+    },
+    {
+      "id": "hifi-folders",
+      "source": "folders-after-link.png",
+      "files": {
+        "1000": "media/hifi/hifi-folders-1000.webp",
+        "full": "media/hifi/hifi-folders-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The Algorithms Folders view shows the same files as a tree under each concept; under BFS, BFS_shortest_paths.pdf carries a \"3 concepts\" badge and lists BFS · Shortest Paths · Dijkstra. The \"Linked to Dijkstra\" toast with Undo is still visible.",
+      "flowStep": null,
+      "caption": "Folders view after linking the note to Dijkstra"
+    },
+    {
+      "id": "hifi-extra-library",
+      "source": "library-all-p1.png",
+      "files": {
+        "1000": "media/hifi/hifi-extra-library-1000.webp",
+        "full": "media/hifi/hifi-extra-library-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The All files library, headed \"All your material. One place.\", lists 76 files in a table with linked concept tags and modified dates. The first three rows, Lecture 7.pdf, Chapter 4.pdf and HW3_solutions.pdf, read \"Not linked yet\".",
+      "flowStep": null,
+      "caption": "All files table with linked concepts"
+    },
+    {
+      "id": "hifi-extra-filters",
+      "source": "filters-pdf-algorithms.png",
+      "files": {
+        "1000": "media/hifi/hifi-extra-filters-1000.webp",
+        "full": "media/hifi/hifi-extra-filters-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The \"Find your material\" filter popover open over Home with File type set to PDF documents and Map set to Algorithms. Concept, Connections and Modified stay at their defaults and the button reads \"Show 12 files\".",
+      "flowStep": null,
+      "caption": "Filters narrowed to PDFs in Algorithms"
+    },
+    {
+      "id": "hifi-extra-simplified",
+      "source": "algorithms-simplified.png",
+      "files": {
+        "1000": "media/hifi/hifi-extra-simplified-1000.webp",
+        "full": "media/hifi/hifi-extra-simplified-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The Algorithms map with \"Simplify your map\" switched on: a dashed \"+3 concepts, Click to expand\" group replaces three nodes, leaving Graph Theory, BFS, Shortest Paths, Greedy and Dijkstra on view. The view menu reads \"Simplified view\".",
+      "flowStep": null,
+      "caption": "Simplified map groups related branches"
+    },
+    {
+      "id": "hifi-extra-biology",
+      "source": "biology-overview.png",
+      "files": {
+        "1000": "media/hifi/hifi-extra-biology-1000.webp",
+        "full": "media/hifi/hifi-extra-biology-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The Biology knowledge map with 12 concepts and 31 files, branching from Biology into Ecology, Cell Biology and Genetics and down to Organelles and Ecosystems through \"includes\" and \"part of\" lines.",
+      "flowStep": null,
+      "caption": "The Biology map uses the same layout"
+    },
+    {
+      "id": "hifi-extra-privacy",
+      "source": "modal-privacy.png",
+      "files": {
+        "1000": "media/hifi/hifi-extra-privacy-1000.webp",
+        "full": "media/hifi/hifi-extra-privacy-1512.webp"
+      },
+      "width": 1512,
+      "height": 982,
+      "alt": "The \"Your records. Your control.\" dialog with the Demo privacy switch turned on. It explains that the sample records are fictional, personal uploads stay in the browser session, and demo privacy hides content on screen but is not encryption.",
+      "flowStep": null,
+      "caption": "Demo privacy settings for presenting safely"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "images": [
+    {
+      "id": "app-home",
+      "files": { "1200": "media/app/app-home-1200.webp", "2400": "media/app/app-home-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "The built app's Home screen for the sample workspace: a banner offering to open a folder, the heading \"Make room for understanding.\", cards for the Algorithms (24 files, 8 concepts), Biology (31 files, 12 concepts) and HCI (18 files, 7 concepts) maps, and the start of the \"Waiting for a connection\" and \"Recently opened\" lists.",
+      "state": "Home",
+      "pairsWithHifi": "home.png"
+    },
+    {
+      "id": "app-map-algorithms",
+      "files": { "1200": "media/app/app-map-algorithms-1200.webp", "2400": "media/app/app-map-algorithms-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "The Algorithms knowledge map with nothing selected: eight concept nodes (Graph Theory, BFS, DFS, Sorting, Shortest Paths, Greedy, Bellman–Ford, Dijkstra) joined by labelled arrows such as \"part of\", \"requires\" and \"example of\". The right panel shows the map overview with a \"Start with a concept\" prompt.",
+      "state": "Algorithms map overview",
+      "pairsWithHifi": "algorithms-overview.png"
+    },
+    {
+      "id": "app-map-bfs",
+      "files": { "1200": "media/app/app-map-bfs-1200.webp", "2400": "media/app/app-map-bfs-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "BFS selected on the Algorithms map: BFS is dark, Graph Theory and Shortest Paths stay bright, and the other five concepts fade. The side panel lists BFS's four files (Lecture 7 — Graph Search.pdf, BFS notes.md, BFS_shortest_paths.pdf, Practice set 3.pdf) and its two connected concepts.",
+      "state": "BFS selected, focus and fade",
+      "pairsWithHifi": "algorithms-c-bfs.png"
+    },
+    {
+      "id": "app-file-bfs-shortest-paths",
+      "files": { "1200": "media/app/app-file-bfs-shortest-paths-1200.webp", "2400": "media/app/app-file-bfs-shortest-paths-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "BFS_shortest_paths.pdf open in the side panel next to the focused map: file details, a text preview titled \"BFS & shortest paths\", a \"Link to another concept\" button, and its two linked concepts, BFS (related to) and Shortest Paths (example of).",
+      "state": "File preview",
+      "pairsWithHifi": "algorithms-c-bfs-f-bfs-shortest-paths-pdf.png"
+    },
+    {
+      "id": "app-link-mode",
+      "files": { "1200": "media/app/app-link-mode-1200.webp", "2400": "media/app/app-link-mode-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "Link mode: a dark \"Choose a concept\" bar reads \"Link BFS_shortest_paths.pdf without making a copy.\" BFS and Shortest Paths are greyed and marked Linked, while the other six concepts have dashed outlines and a plus badge as possible targets.",
+      "state": "Choosing a target concept",
+      "pairsWithHifi": "link-mode.png"
+    },
+    {
+      "id": "app-relationship-dijkstra",
+      "files": { "1200": "media/app/app-relationship-dijkstra-1200.webp", "2400": "media/app/app-relationship-dijkstra-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "The \"Link to Dijkstra\" popover next to the Dijkstra node, showing BFS_shortest_paths.pdf and relationship options (related to, part of, requires, example of, similar to, used for, Custom label) with \"related to\" selected. A note reads \"One file, now in 3 concepts. No copies created.\" above a Create connection button.",
+      "state": "Relationship label for Dijkstra",
+      "pairsWithHifi": "rel-dialog-dijkstra.png"
+    },
+    {
+      "id": "app-linked-dijkstra",
+      "files": { "1200": "media/app/app-linked-dijkstra-1200.webp", "2400": "media/app/app-linked-dijkstra-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "After the link: Dijkstra is selected and now shows 3 files, and its side panel lists BFS_shortest_paths.pdf with a \"New\" tag and \"3 concepts\". A toast at the bottom reads \"Linked to Dijkstra · one file, 3 concepts\" with an Undo button.",
+      "state": "Linked to Dijkstra, toast with Undo",
+      "pairsWithHifi": "linked-dijkstra.png"
+    },
+    {
+      "id": "app-folders",
+      "files": { "1200": "media/app/app-folders-1200.webp", "2400": "media/app/app-folders-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "The Algorithms Folders view filtered to PDF documents, with Bellman–Ford collapsed: BFS_shortest_paths.pdf appears under the BFS, Shortest Paths and Dijkstra folders, each row tagged \"3 concepts\" and the Dijkstra row tagged \"New\". The summary reads \"10 files match your filters · in 14 places\", and the link toast is still showing.",
+      "state": "Folders view, one file in three folders",
+      "pairsWithHifi": "folders-after-link.png"
+    },
+    {
+      "id": "app-search-priority-queue",
+      "files": { "1200": "media/app/app-search-priority-queue-1200.webp", "2400": "media/app/app-search-priority-queue-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "The search palette open over a dimmed Home screen with the query \"priority queue\". It offers \"Search all files\" and two file results, Lecture 9 — Dijkstra.pdf and BFS_shortest_paths.pdf, each with a snippet of matching text highlighted.",
+      "state": "Search: priority queue",
+      "pairsWithHifi": null
+    },
+    {
+      "id": "app-demo-mode",
+      "files": { "1200": "media/app/app-demo-mode-1200.webp", "2400": "media/app/app-demo-mode-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "Home with Demo mode switched on: the greeting reads \"Welcome back, Demo Student.\", the profile shows Demo Student, and the map counts drop to 23, 30 and 17 files. A toast reads \"Demo mode is on. 3 private files hidden, 4 note previews blurred.\"",
+      "state": "Demo mode on",
+      "pairsWithHifi": null
+    },
+    {
+      "id": "app-map-bfs-dark",
+      "files": { "1200": "media/app/app-map-bfs-dark-1200.webp", "2400": "media/app/app-map-bfs-dark-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "The same BFS-selected Algorithms map in dark mode: a dark navy interface where the selected BFS node is light, Graph Theory and Shortest Paths stay bright, the other concepts fade, and the Dark mode switch in the sidebar is on.",
+      "state": "BFS selected, dark mode",
+      "pairsWithHifi": null
+    },
+    {
+      "id": "app-styles",
+      "files": { "1200": "media/app/app-styles-1200.webp", "2400": "media/app/app-styles-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "The top of the app's styles page, \"Hello styles\": five colour swatches (Blue, Silver, Navy, Mint, Slate) with navy and white text contrast ratios, the Mist and Blue scales, and the start of a table of text pairs used in the app.",
+      "state": "Styles page",
+      "pairsWithHifi": null
+    },
+    {
+      "id": "app-unlinked",
+      "files": { "1200": "media/app/app-unlinked-1200.webp", "2400": "media/app/app-unlinked-2400.webp" },
+      "width": 2400, "height": 1559,
+      "alt": "Library > Unlinked files listing 10 files grouped under Today and This week. Each row shows a suggested concept found from the file's text, such as Lecture 7.pdf → BFS and HW3_solutions.pdf → Dijkstra, next to a Link button.",
+      "state": "Unlinked files with suggestions",
+      "pairsWithHifi": "library-unlinked.png"
+    }
+  ],
+  "video": {
+    "id": "jimmy-flow",
+    "mp4": "media/video/jimmy-flow.mp4",
+    "webm": "media/video/jimmy-flow.webm",
+    "poster": "media/video/jimmy-flow-poster.webp",
+    "width": 1512,
+    "height": 982,
+    "durationSeconds": 27.36,
+    "description": "Screen recording of the built app at 1512 × 982 with a visible pointer. Starting on Home, it opens the Algorithms map and selects BFS, so unrelated concepts fade. It opens BFS_shortest_paths.pdf, links it to Dijkstra as \"related to\" (a toast offers Undo), and shows the file in Dijkstra's list. The Folders view, filtered to PDFs, then shows the same file under BFS, Shortest Paths and Dijkstra.",
+    "steps": [
+      { "t": 0, "label": "Home: the sample workspace with Algorithms, Biology and HCI maps" },
+      { "t": 1.99, "label": "Open the Algorithms map" },
+      { "t": 3.9, "label": "Select BFS: related concepts stay, the rest fade, the panel lists BFS files" },
+      { "t": 6.38, "label": "Open BFS_shortest_paths.pdf: the preview shows its text" },
+      { "t": 8.58, "label": "Link to another concept: choose a target on the map" },
+      { "t": 10.47, "label": "Pick Dijkstra: the relationship popover opens" },
+      { "t": 12.26, "label": "Choose the label \"related to\"" },
+      { "t": 13.96, "label": "Create connection: toast with Undo, Dijkstra selected" },
+      { "t": 15.87, "label": "Dijkstra's file list now includes BFS_shortest_paths.pdf" },
+      { "t": 18.14, "label": "Open the Folders view" },
+      { "t": 21.33, "label": "Show PDF documents only" },
+      { "t": 23.72, "label": "Collapse Bellman–Ford" },
+      { "t": 25.87, "label": "BFS_shortest_paths.pdf appears under BFS, Shortest Paths and Dijkstra" }
+    ]
+  }
+}

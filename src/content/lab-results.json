@@ -1,0 +1,426 @@
+{
+  "measuredOn": "Google Chrome 158.0.8127.108 (Playwright channel \"chrome\", headless, 1280x800 fresh context) on macOS; production build served by vite preview on localhost:4321; measured 2026-12-06",
+  "sample": {
+    "files": 83,
+    "tally": "13 of 13 run · 9 pass · 0 fail · 3 skipped · 1 manual",
+    "cards": [
+      {
+        "id": "r3-listing",
+        "requirement": "R3",
+        "title": "Lists the folder with name, type, size and modified date",
+        "status": "skipped",
+        "summary": "Needs at least 200 files: load the scale data set or open a larger folder.",
+        "metrics": {
+          "Files listed": "83",
+          "Time to list": "1.3 ms",
+          "Types": "image 6 · pptx 13 · pdf 32 · markdown 17 · docx 15",
+          "Files two or more folders deep": "73",
+          "Every file has name, type, size and modified date": "yes",
+          "Check run time": "2 ms"
+        }
+      },
+      {
+        "id": "r4-integrity",
+        "requirement": "R4",
+        "title": "Linking one file to three concepts leaves exactly one copy",
+        "status": "pass",
+        "summary": "83 files, identical checksums, 1 copy, 3 concepts.",
+        "metrics": {
+          "File": "Algorithms/Notes/BFS_shortest_paths.pdf",
+          "Concepts linked during the check": "3",
+          "Files before / after": "83 / 83",
+          "SHA-256 of every file unchanged": "yes",
+          "Copies of the file on disk": "1",
+          "Index": "kept in IndexedDB (a sample workspace has no folder to write to)",
+          "Digest": "c48687e5ac4ad33b",
+          "Check run time": "56 ms"
+        }
+      },
+      {
+        "id": "r5-map",
+        "requirement": "R5",
+        "title": "A map of 50 concepts and 80 labelled edges is available",
+        "status": "skipped",
+        "summary": "Load the scale data set: it contains the map \"Fifty concepts\".",
+        "metrics": {
+          "Check run time": "0 ms"
+        }
+      },
+      {
+        "id": "r6-focus",
+        "requirement": "R6",
+        "title": "Highlighted set equals a breadth-first search plus the path to the root, in under 100 ms",
+        "status": "pass",
+        "summary": "24 focus sets match the graph search exactly; slowest 0.1 ms.",
+        "metrics": {
+          "Map": "Algorithms · 8 concepts · 6 edges",
+          "Focus sets equal to the graph search": "24 of 24 · 83 faded concepts compared",
+          "Slowest computation": "0.1 ms",
+          "Highlight updates on the map (click → painted)": "no samples yet: select concepts and switch the depth on the map",
+          "Check run time": "1 ms"
+        }
+      },
+      {
+        "id": "r8-index",
+        "requirement": "R8",
+        "title": "First index of 500 files in under 10 s",
+        "status": "skipped",
+        "summary": "Needs the 500-file data set (this workspace has 83 files).",
+        "metrics": {
+          "Check run time": "0 ms"
+        }
+      },
+      {
+        "id": "r8-reopen",
+        "requirement": "R8",
+        "title": "Reopening the app takes under 1 s",
+        "status": "pass",
+        "summary": "This page was usable 319 ms after navigation started (83 files).",
+        "metrics": {
+          "Navigation start → workspace painted": "319 ms (navigate · from cache)",
+          "IndexedDB → store": "56 ms",
+          "Files in the workspace": "83",
+          "Check run time": "0 ms"
+        }
+      },
+      {
+        "id": "r9-search",
+        "requirement": "R9",
+        "title": "Ten phrase queries: expected file in the top 3, each under 100 ms",
+        "status": "pass",
+        "summary": "10/10 in the top 3 · slowest 1.6 ms · 83 files indexed.",
+        "metrics": {
+          "Expected file in the top 3": "10 of 10",
+          "Slowest query": "1.6 ms",
+          "Files in the index": "83 (load the scale data set for the 300-file run)",
+          "“priority queue” → Lecture 9 — Dijkstra.pdf": "rank 1 · 1.6 ms",
+          "“negative cycle” → Relaxation rounds.docx": "rank 1 · 0.5 ms",
+          "“finishing time” → Topological sort.md": "rank 1 · 0.3 ms",
+          "“divide and conquer” → Merge sort.pptx": "rank 1 · 0.3 ms",
+          "“Kruskal” → Minimum spanning trees.pptx": "rank 1 · 0.2 ms",
+          "“thylakoid membrane” → Photosynthesis reactions.pdf": "rank 1 · 0.2 ms",
+          "“electron transport chain” → ATP yield worksheet.docx": "rank 1 · 0.3 ms",
+          "“finch beaks” → Evolution overview.pptx": "rank 1 · 0.2 ms",
+          "“think-aloud” → Lab 2 — Usability.pdf": "rank 1 · 0.3 ms",
+          "“screen reader” → Accessibility checklist.md": "rank 1 · 0.2 ms",
+          "Check run time": "5 ms"
+        }
+      },
+      {
+        "id": "r9-tokens",
+        "requirement": "R9",
+        "title": "Tokens type: concept: map: is:starred is:unlinked rel: list exactly the right files",
+        "status": "pass",
+        "summary": "6 token queries list exactly the expected files.",
+        "metrics": {
+          "type:pdf": "32 files (expected 32)",
+          "is:starred": "3 files (expected 3)",
+          "is:unlinked": "10 files (expected 10)",
+          "concept:BFS": "4 files (expected 4)",
+          "map:Algorithms": "24 files (expected 24)",
+          "rel:requires": "1 files (expected 1)",
+          "Check run time": "1 ms"
+        }
+      },
+      {
+        "id": "r10-suggest",
+        "requirement": "R10",
+        "title": "Top suggestion is right for at least 8 of 10 unlinked files, under 1 s each, without the network",
+        "status": "pass",
+        "summary": "10/10 correct · slowest 1.1 ms · no network request.",
+        "metrics": {
+          "Correct top suggestion": "10 of 10",
+          "Slowest file": "1.1 ms",
+          "Requests to other hosts during the run": "0",
+          "Lecture 7.pdf → BFS": "BFS · 1.1 ms",
+          "Chapter 4.pdf → Cellular respiration": "Cellular respiration · 0.2 ms",
+          "HW3_solutions.pdf → Dijkstra": "Dijkstra · 0.2 ms",
+          "lec12_slides.pptx → Photosynthesis": "Photosynthesis · 0.1 ms",
+          "reading_week3.pdf → Usability Testing": "Usability Testing · 0.2 ms",
+          "notes (1).md → Sorting": "Sorting · 0.1 ms",
+          "handout_final.docx → DNA": "DNA · 0.2 ms",
+          "tutorial 5.pdf → Greedy": "Greedy · 0.2 ms",
+          "scan_2026-11-03.pdf → Accessibility": "Accessibility · 0.2 ms",
+          "Untitled document.docx → Evolution": "Evolution · 0.1 ms",
+          "Check run time": "54 ms"
+        }
+      },
+      {
+        "id": "r11-network",
+        "requirement": "R11",
+        "title": "Only fonts are loaded from the network; no request carries a file name",
+        "status": "pass",
+        "summary": "11 requests since this page loaded: this app and Google Fonts only.",
+        "metrics": {
+          "localhost:4321 (this app)": "10 requests",
+          "fonts.googleapis.com": "1 requests",
+          "Requests that contain a file name": "0",
+          "Check run time": "1 ms"
+        }
+      },
+      {
+        "id": "r11-demo",
+        "requirement": "R11",
+        "title": "Demo mode removes private files from every list and renames the student",
+        "status": "pass",
+        "summary": "3 private files hidden everywhere, 4 previews blurred, name “Demo Student”.",
+        "metrics": {
+          "Files marked private": "3",
+          "Hidden in Demo mode": "3",
+          "Private files left in any list": "0",
+          "Personal-note previews blurred": "4 of 4",
+          "Name shown": "Demo Student",
+          "Demo mode is now": "off",
+          "Check run time": "1 ms"
+        }
+      },
+      {
+        "id": "r11-passcode",
+        "requirement": "R11",
+        "title": "The passcode is stored only as a salted hash",
+        "status": "manual",
+        "summary": "No passcode is set. Set one in Privacy settings, then run this check again.",
+        "metrics": {
+          "Check run time": "1 ms"
+        }
+      },
+      {
+        "id": "r12-folders",
+        "requirement": "R12",
+        "title": "Folders totals equal the map counts; a file linked to n concepts appears n times",
+        "status": "pass",
+        "summary": "Every map: folder rows = concepts, file rows = links, distinct files = the map’s file count.",
+        "metrics": {
+          "Algorithms": "8 folders · 27 file rows · map: 8 concepts, 27 links, 24 files",
+          "Biology": "12 folders · 32 file rows · map: 12 concepts, 32 links, 31 files",
+          "HCI": "7 folders · 19 file rows · map: 7 concepts, 19 links, 18 files",
+          "Check run time": "1 ms"
+        }
+      }
+    ]
+  },
+  "scale": {
+    "files": 583,
+    "tally": "13 of 13 run · 12 pass · 0 fail · 0 skipped · 1 manual",
+    "cards": [
+      {
+        "id": "r3-listing",
+        "requirement": "R3",
+        "title": "Lists the folder with name, type, size and modified date",
+        "status": "pass",
+        "summary": "583 files listed in 3.2 ms.",
+        "metrics": {
+          "Files listed": "583",
+          "Time to list": "3.2 ms",
+          "Types": "image 56 · pptx 63 · pdf 232 · markdown 142 · docx 90",
+          "Files two or more folders deep": "573",
+          "Every file has name, type, size and modified date": "yes",
+          "Check run time": "4 ms"
+        }
+      },
+      {
+        "id": "r4-integrity",
+        "requirement": "R4",
+        "title": "Linking one file to three concepts leaves exactly one copy",
+        "status": "pass",
+        "summary": "583 files, identical checksums, 1 copy, 3 concepts.",
+        "metrics": {
+          "File": "Algorithms/Notes/BFS_shortest_paths.pdf",
+          "Concepts linked during the check": "3",
+          "Files before / after": "583 / 583",
+          "SHA-256 of every file unchanged": "yes",
+          "Copies of the file on disk": "1",
+          "Index": "kept in IndexedDB (a sample workspace has no folder to write to)",
+          "Digest": "8671566c31f70290",
+          "Check run time": "77 ms"
+        }
+      },
+      {
+        "id": "r5-map",
+        "requirement": "R5",
+        "title": "A map of 50 concepts and 80 labelled edges is available",
+        "status": "pass",
+        "summary": "Open the map with the FPS badge on: panning and zooming must stay above 50 fps.",
+        "metrics": {
+          "Concepts": "50",
+          "Edges": "80",
+          "Labels in use": "part of · requires · example of · similar to · used for",
+          "Check run time": "1 ms"
+        }
+      },
+      {
+        "id": "r6-focus",
+        "requirement": "R6",
+        "title": "Highlighted set equals a breadth-first search plus the path to the root, in under 100 ms",
+        "status": "pass",
+        "summary": "150 focus sets match the graph search exactly; slowest 0.1 ms.",
+        "metrics": {
+          "Map": "Fifty concepts · 50 concepts · 80 edges",
+          "Focus sets equal to the graph search": "150 of 150 · 4048 faded concepts compared",
+          "Slowest computation": "0.1 ms",
+          "Highlight updates on the map (click → painted)": "no samples yet: select concepts and switch the depth on the map",
+          "Check run time": "4 ms"
+        }
+      },
+      {
+        "id": "r8-index",
+        "requirement": "R8",
+        "title": "First index of 500 files in under 10 s",
+        "status": "pass",
+        "summary": "583 files indexed from scratch in 170 ms.",
+        "metrics": {
+          "Files indexed": "583 of 583",
+          "Time to extract the text and build the index": "170 ms",
+          "Check run time": "170 ms"
+        }
+      },
+      {
+        "id": "r8-reopen",
+        "requirement": "R8",
+        "title": "Reopening the app takes under 1 s",
+        "status": "pass",
+        "summary": "This page was usable 319 ms after navigation started (583 files).",
+        "metrics": {
+          "Navigation start → workspace painted": "319 ms (navigate · from cache)",
+          "IndexedDB → store": "56 ms",
+          "Files in the workspace": "583",
+          "Check run time": "1 ms"
+        }
+      },
+      {
+        "id": "r9-search",
+        "requirement": "R9",
+        "title": "Ten phrase queries: expected file in the top 3, each under 100 ms",
+        "status": "pass",
+        "summary": "10/10 in the top 3 · slowest 1.2 ms · 583 files indexed.",
+        "metrics": {
+          "Expected file in the top 3": "10 of 10",
+          "Slowest query": "1.2 ms",
+          "Files in the index": "583 of 583",
+          "“priority queue” → Lecture 9 — Dijkstra.pdf": "rank 1 · 1.2 ms",
+          "“negative cycle” → Relaxation rounds.docx": "rank 1 · 0.3 ms",
+          "“finishing time” → Topological sort.md": "rank 1 · 0.3 ms",
+          "“divide and conquer” → Merge sort.pptx": "rank 1 · 0.4 ms",
+          "“Kruskal” → Minimum spanning trees.pptx": "rank 1 · 0.2 ms",
+          "“thylakoid membrane” → Photosynthesis reactions.pdf": "rank 1 · 0.2 ms",
+          "“electron transport chain” → ATP yield worksheet.docx": "rank 1 · 0.2 ms",
+          "“finch beaks” → Evolution overview.pptx": "rank 1 · 0.1 ms",
+          "“think-aloud” → Lab 2 — Usability.pdf": "rank 1 · 0.2 ms",
+          "“screen reader” → Accessibility checklist.md": "rank 1 · 0.1 ms",
+          "Check run time": "4 ms"
+        }
+      },
+      {
+        "id": "r9-tokens",
+        "requirement": "R9",
+        "title": "Tokens type: concept: map: is:starred is:unlinked rel: list exactly the right files",
+        "status": "pass",
+        "summary": "6 token queries list exactly the expected files.",
+        "metrics": {
+          "type:pdf": "232 files (expected 232)",
+          "is:starred": "3 files (expected 3)",
+          "is:unlinked": "30 files (expected 30)",
+          "concept:BFS": "4 files (expected 4)",
+          "map:Algorithms": "24 files (expected 24)",
+          "rel:requires": "81 files (expected 81)",
+          "Check run time": "2 ms"
+        }
+      },
+      {
+        "id": "r10-suggest",
+        "requirement": "R10",
+        "title": "Top suggestion is right for at least 8 of 10 unlinked files, under 1 s each, without the network",
+        "status": "pass",
+        "summary": "10/10 correct · slowest 1.9 ms · no network request.",
+        "metrics": {
+          "Correct top suggestion": "10 of 10",
+          "Slowest file": "1.9 ms",
+          "Requests to other hosts during the run": "0",
+          "Lecture 7.pdf → BFS": "BFS · 1.9 ms",
+          "Chapter 4.pdf → Cellular respiration": "Cellular respiration · 0.3 ms",
+          "HW3_solutions.pdf → Dijkstra": "Dijkstra · 0.2 ms",
+          "lec12_slides.pptx → Photosynthesis": "Photosynthesis · 0.1 ms",
+          "reading_week3.pdf → Usability Testing": "Usability Testing · 0.1 ms",
+          "notes (1).md → Sorting": "Sorting · 0.2 ms",
+          "handout_final.docx → DNA": "DNA · 0.1 ms",
+          "tutorial 5.pdf → Greedy": "Greedy · 0.1 ms",
+          "scan_2026-11-03.pdf → Accessibility": "Accessibility · 0.3 ms",
+          "Untitled document.docx → Evolution": "Evolution · 0.1 ms",
+          "Check run time": "56 ms"
+        }
+      },
+      {
+        "id": "r11-network",
+        "requirement": "R11",
+        "title": "Only fonts are loaded from the network; no request carries a file name",
+        "status": "pass",
+        "summary": "11 requests since this page loaded: this app and Google Fonts only.",
+        "metrics": {
+          "localhost:4321 (this app)": "10 requests",
+          "fonts.googleapis.com": "1 requests",
+          "Requests that contain a file name": "0",
+          "Check run time": "1 ms"
+        }
+      },
+      {
+        "id": "r11-demo",
+        "requirement": "R11",
+        "title": "Demo mode removes private files from every list and renames the student",
+        "status": "pass",
+        "summary": "13 private files hidden everywhere, 14 previews blurred, name “Demo Student”.",
+        "metrics": {
+          "Files marked private": "13",
+          "Hidden in Demo mode": "13",
+          "Private files left in any list": "0",
+          "Personal-note previews blurred": "14 of 14",
+          "Name shown": "Demo Student",
+          "Demo mode is now": "off",
+          "Check run time": "2 ms"
+        }
+      },
+      {
+        "id": "r11-passcode",
+        "requirement": "R11",
+        "title": "The passcode is stored only as a salted hash",
+        "status": "manual",
+        "summary": "No passcode is set. Set one in Privacy settings, then run this check again.",
+        "metrics": {
+          "Check run time": "0 ms"
+        }
+      },
+      {
+        "id": "r12-folders",
+        "requirement": "R12",
+        "title": "Folders totals equal the map counts; a file linked to n concepts appears n times",
+        "status": "pass",
+        "summary": "Every map: folder rows = concepts, file rows = links, distinct files = the map’s file count.",
+        "metrics": {
+          "Algorithms": "8 folders · 27 file rows · map: 8 concepts, 27 links, 24 files",
+          "Biology": "12 folders · 32 file rows · map: 12 concepts, 32 links, 31 files",
+          "HCI": "7 folders · 19 file rows · map: 7 concepts, 19 links, 18 files",
+          "Scale test": "150 folders · 688 file rows · map: 150 concepts, 688 links, 480 files",
+          "Fifty concepts": "50 folders · 0 file rows · map: 50 concepts, 0 links, 0 files",
+          "Check run time": "2 ms"
+        }
+      }
+    ]
+  },
+  "reopen": {
+    "status": "pass",
+    "ms": 84,
+    "detail": "84 ms (reload · from cache)",
+    "indexedDbToStore": "9.2 ms",
+    "files": 583
+  },
+  "notes": [
+    "Sample workspace: 83 files, 27 concepts, 3 maps. Tally: 9 pass, 0 fail, 3 skipped, 1 manual. r3-listing, r5-map and r8-index are skipped there because they need the scale data set.",
+    "Scale data set: 583 files, 227 concepts, 5 maps. Tally: 12 pass, 0 fail, 0 skipped, 1 manual.",
+    "r11-passcode stays Manual in both runs: no passcode was set (\"Set one in Privacy settings, then run this check again\"); this run did not change settings.",
+    "r8-reopen inside Run all checks reports the first page load of the session (319 ms, navigate from cache). The reopen value is from the separate run after a page reload with the scale data set loaded: 84 ms (reload, from cache).",
+    "r5-map confirms the 50-concept / 80-edge map exists; its card says the 50 fps pan/zoom requirement must be checked on the map with the FPS badge, which this run did not do.",
+    "r6-focus: the click-to-painted highlight timing reads \"no samples yet\" because no one interacted with the map in this run.",
+    "Lab report metrics (scale run): first index of 583 files median 170.2 ms (max 187 ms over 4 runs, budget 10000 ms); search query p95 1.6 ms over 20 queries (budget 100 ms); suggestion per file max 1.9 ms over 40 files (budget 1000 ms); boot 55.6 ms (budget 1000 ms).",
+    "The Lab covers R3, R4, R5, R6, R8, R9, R10, R11 and R12. R1, R2 and R7 have no check card; docs/evidence.md covers them with manual steps.",
+    "Headless Chrome on a developer machine; timings will differ on other hardware. No console errors were logged during the run."
+  ]
+}
